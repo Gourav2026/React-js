@@ -1,0 +1,49 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'helveica neue';
+}
+
+html, body{
+  height: 100%;
+  width: 100%;
+  background-color: rgb(19, 20, 20);
+}
+
+.card{
+  background-color: rgb(66, 70, 71);
+  border-radius: 20px;
+  margin: 20px;
+  padding: 20px;
+  color: aliceblue;
+  align-items: center;
+  text-align: center;
+  
+
+
+}
+
+.nav{
+  background-color: rgb(23, 144, 144);
+  text-align: center;
+  height: 50px;
+  padding: 10px;
+}
+
+#btn{
+  
+  background-color: rgb(12, 163, 209);
+  
+  justify-content: center;
+  padding: 5px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 5px;
+  
+  color: aliceblue;
+}
+
+#btn:hover {
+   background-color: rgb(40, 98, 244);
+}
